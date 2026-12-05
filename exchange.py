@@ -11,4 +11,4 @@ rate = float(input("Enter exchange rate (1 IDR = ? KRW): "))
 krw = idr * rate
 
 # Display the conversion result
-print("Amount in KRW:", krw)
+print(f"Amount in KRW: {krw:.2f}")
